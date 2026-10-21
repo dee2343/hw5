@@ -1,0 +1,14 @@
+C:\Users\stu2000\Desktop\C#\hw5\switchstatements\obj\Debug\net10.0\switchstatements.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stu2000\Desktop\C#\hw5\switchstatements\obj\Debug\net10.0\switchstatements.AssemblyInfoInputs.cache
+C:\Users\stu2000\Desktop\C#\hw5\switchstatements\obj\Debug\net10.0\switchstatements.AssemblyInfo.cs
+C:\Users\stu2000\Desktop\C#\hw5\switchstatements\obj\Debug\net10.0\switchstatements.csproj.CoreCompileInputs.cache
+C:\Users\stu2000\Desktop\C#\hw5\switchstatements\obj\Debug\net10.0\switchstatements.dll
+C:\Users\stu2000\Desktop\C#\hw5\switchstatements\obj\Debug\net10.0\refint\switchstatements.dll
+C:\Users\stu2000\Desktop\C#\hw5\switchstatements\obj\Debug\net10.0\switchstatements.pdb
+C:\Users\stu2000\Desktop\C#\hw5\switchstatements\bin\Debug\net10.0\switchstatements.exe
+C:\Users\stu2000\Desktop\C#\hw5\switchstatements\bin\Debug\net10.0\switchstatements.deps.json
+C:\Users\stu2000\Desktop\C#\hw5\switchstatements\bin\Debug\net10.0\switchstatements.runtimeconfig.json
+C:\Users\stu2000\Desktop\C#\hw5\switchstatements\bin\Debug\net10.0\switchstatements.dll
+C:\Users\stu2000\Desktop\C#\hw5\switchstatements\bin\Debug\net10.0\switchstatements.pdb
+C:\Users\stu2000\Desktop\C#\hw5\switchstatements\obj\Debug\net10.0\switchstatements.genruntimeconfig.cache
+C:\Users\stu2000\Desktop\C#\hw5\switchstatements\obj\Debug\net10.0\ref\switchstatements.dll
